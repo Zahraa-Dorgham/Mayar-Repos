@@ -1,0 +1,652 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#f8f8f8;
+}
+
+/* NAVBAR */
+#navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:20px 50px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:transparent;
+  color:white;
+  transition:0.3s;
+  z-index:1000;
+}
+
+#navbar.scrolled{
+  background:white;
+  color:black;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.logo{
+  font-size:38px;
+  font-weight:bold;
+}
+
+.logo span{
+  color:red;
+}
+
+.nav-links{
+  display:flex;
+  gap:25px;
+  list-style:none;
+  margin-left: auto; /* 🔥 pushes menu to the right */
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:white;
+  transition:0.3s;
+}
+
+#navbar.scrolled .nav-links a{
+  color:black;
+}
+
+.nav-links a:hover{
+  color:red;
+}
+
+.nav-links .active a{
+  color:red;
+}
+/* HELP BUTTON */
+.help {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid white;
+  padding: 8px 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.help:hover {
+  background:rgb(220, 2, 2);
+  border-color:rgb(220, 2, 2);
+  color: white;
+}
+
+/* SCROLLED FIX */
+#navbar.scrolled .help {
+  border: 1px solid black;
+}
+#navbar.scrolled .help:hover {
+  background: rgb(194, 2, 2);
+  color: white;
+}
+.help {
+  margin-left: 10px; /* small space between menu and button */
+}
+
+
+/* HERO */
+.hero {
+  height: 800px;
+  background: url("https://images.surfacemag.com/app/uploads/2019/09/09142707/lotus-evija-lead-2000x1125.jpg") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* OVERLAY */
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+}
+
+/* TEXT */
+.hero-text {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.hero-text p {
+  letter-spacing: 5px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.hero-text h1 {
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.hero-text span {
+  color: rgb(233, 2, 2);
+}
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Dancing+Script:wght@400..700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quintessential&family=Rubik+Bubbles&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+.para2{
+    padding: 80px 10%;
+}
+.container2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+.text2{
+    flex: 1;
+}
+.small-title{
+    letter-spacing: 3px;
+    color: rgb(222, 4, 4);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+.text2 h1{
+    font-size: 42px;
+    color: #222;
+    line-height: 1.3;
+    margin-bottom: 20px;
+
+}
+.text2 h1 span{
+    color:rgb(184, 37, 37); 
+}
+.text2 p{
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+.features2{
+    margin-bottom: 25px;
+}
+.feature2{
+    margin-bottom: 10px;
+    color: #444;
+    font-size: 15px;
+}
+.btn2{
+    background: #e00101;
+    color: white;
+    border: none;
+    padding: 20px 28px;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn2 :hover{
+    background: #e70303;
+}
+.image2{
+    position: relative;
+    flex: 1;
+    display: inline-block;
+
+}
+.image2 img{
+    width: 100%;
+    border-radius: 20px;
+    display: flex;
+}
+.play-btn{
+    position: absolute;
+    bottom: -25px;
+    left: -25px;
+    background: #d10101;
+    color: white;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.header2{ 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.header2 p{
+    font-size: 10px;
+    line-height: 10px;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 300;
+    color: #ce1f08;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+    z-index: 1;
+    text-transform: uppercase;
+    letter-spacing: 6px
+}
+.header2 h2{
+    font-size: 35px;
+    font-family: 'Outfit', sans-serif;
+    color: #1b1b1b;
+    position: relative;
+    margin-bottom: 15px;
+    line-height: 1.25em;
+    font-weight: 700;
+}
+.header2 h2 span{
+    color: #df0303;
+}
+.services-container2{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+.card2{
+    position: relative;
+    width: 350px;
+    height: 450px;
+    border-radius: 30px;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+
+}
+.overlay2{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+.card2 h3{
+    background-color: black;
+    color: white;
+    margin: 0;
+    padding: 30px 20px;
+    font-size: 1.2rem;
+    border-top-left-radius: 40px;
+}
+
+
+.hero4 {
+  height: 80vh;
+  background: url("https://duruthemes.com/demo/html/renax/light/img/slider/3.jpg") center/cover no-repeat;
+  position: relative;
+}
+
+.hero4::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+
+.overlay4 {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.subtitle4 {
+  color: rgb(239, 2, 2);
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.overlay4 h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.desc4 {
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+/* BUTTONS */
+.buttons4 {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.whatsapp {
+  background: rgb(200, 1, 1);
+  color: #fff;
+}
+
+.outline {
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.outline:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* LOGOS SLIDER */
+.brands4 {
+  overflow: hidden;
+  background: #fff;
+  padding: 20px 0;
+}
+
+.slide-track4 {
+  display: flex;
+  gap: 60px;
+  width: calc(150px * 12);
+  animation: scroll 20s linear infinite;
+}
+
+.slide-track4 img {
+  width: 90px;
+  opacity: 0.7;
+  transition: 0.3s;
+}
+
+.slide-track4 img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.number-tag{
+    position: absolute;
+    bottom: 60px;
+    left: 30px;
+    background-color: #ce0202;
+    color: #f8e6e6;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border: 5px solid #fff ;
+}
+
+
+
+.test3 {
+    padding: 80px 10%;
+    background: #f9f9f9;
+    text-align: center;
+    overflow: hidden;
+}
+
+.subtitle3{
+    color: #c23826;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.title3{
+    font-size: 32px;
+    margin-bottom: 50px;
+}
+
+.slider3{
+    overflow: hidden;
+}
+
+.cards3{
+    display: flex;
+    gap: 30px;
+    transition: 0.8s;
+}
+
+.card3{
+    background: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    min-width: 300px;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.card3:hover{
+    transform: translateY(-10px);
+}
+
+.stars3 {
+    color: #c23826;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.card3 p{
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.client3{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.client3 img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.client3 h4{
+    font-size: 14px;
+}
+
+.client3 span{
+    font-size: 12px;
+    color: #888;
+}
+
+
+.footer {
+  background: #0f0f0f;
+  color: #fff;
+  padding: 60px 40px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #222;
+  padding-bottom: 30px;
+}
+.contact-block {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;   /* IMPORTANT */
+  gap: 30px;
+}
+.contact-list {
+    display: flex;           /* ADD this line */
+    flex-wrap: wrap;        /* ADD this line – allows wrapping on small screens */
+    flex-direction: column;
+    gap: 30px;              /* ADD this line – space between items */
+    justify-content: space-between; /* optional, spreads them evenly */
+}
+.contact-row {
+    display: flex;
+    flex-wrap: wrap;        /* wrap on small screens */
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px 40px;
+        }
+
+.contact-item {
+  display: flex;
+  align-items: center;   /* vertical alignment */
+  gap: 12px;
+  flex: 1;
+  justify-content: space-between;
+}
+
+.contact-item:last-child {
+    margin-bottom: 20px;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* aligns text with logo */
+}
+
+.label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    letter-spacing: 0.3px;
+}
+
+.value {
+    font-size: 15px;
+    color: #cbdef5;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.value a {
+    color: #cbdef5;
+    text-decoration: none;
+}
+
+.value a:hover {
+    color: red;
+}
+
+/* optional hover effect for the whole block */
+.contact-item:hover .value,
+.contact-item:hover .value a {
+    color: red;
+}
+
+.footer-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-box .icon {
+  background: red;
+  color: #000;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 18px;
+}
+
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+.footer-col {
+  max-width: 300px;
+}
+
+.logo6 {
+  color: red;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col li {
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.subscribe-box {
+  display: flex;
+  margin-top: 10px;
+  border: 1px solid #444;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.subscribe-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+}
+
+.subscribe-box button {
+  background: red;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  border-top: 1px solid #222;
+  padding-top: 20px;
+}
+
+.top-btn {
+  background: red;
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.contact-item img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;   /* 🔥 prevents image from moving away */
+}
+
